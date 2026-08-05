@@ -2,7 +2,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 
 const UserContext = createContext(null);
 
-const BASE = "http://localhost:5000/api";
+const BASE = `${import.meta.env.VITE_API_URL}/api`;
 
 function getToken() {
   return localStorage.getItem("token");
